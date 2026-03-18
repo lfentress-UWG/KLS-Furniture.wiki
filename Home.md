@@ -9,7 +9,7 @@
 - Lonnie Fentress – lfentre1@my.westga.edu – GitHub: @lfentress-UWG
 - Haghighi, Khashayar – khaghig1@my.westga.edu – GitHub: @khashayar-h
 - Pozdeev, Sergei – spozdee1@my.westga.edu – GitHub: @reking06
-- Instructor: Dr. Lei Yang – lyang@westga.edu – GitHub: @lyanguwg
+- Instructor: Dr. Li Yang – lyang@westga.edu – GitHub: @lyanguwg
 
 
 ## Project Elements
